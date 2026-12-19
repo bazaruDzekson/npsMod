@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "npcmod",
+  "version": "1.0.0",
+  "name": "NPC Studio",
+  "description": "Настраиваемые NPC: скины, диалоги, маршруты, общение.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.npcmod.NpcMod"],
+    "client": ["com.example.npcmod.client.NpcClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.x"
+  }
+}
